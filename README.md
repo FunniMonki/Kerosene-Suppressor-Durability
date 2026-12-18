@@ -26,7 +26,7 @@ The game has no native durability stat for weapon parts, so this addon adds one 
 ## Installation
 
 1. Download `SuppressorDurability-1.0.2.zip` from the Releases page (or clone this repo).
-2. Copy **`SuppressorDurability.asi`** from the zip into your Kerosene mods folder:
+2. Copy **`SuppressorDurability.asi`** from the zip into your mods folder next to kerosene.asi:
 
    ```
    ...\Grand Theft Auto VI\Vodka\mods\
